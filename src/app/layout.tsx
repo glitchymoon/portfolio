@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   description:
     "Adithya Anand — Backend & Blockchain Engineer specializing in zero-knowledge proofs, Rust (Axum), Solana, and distributed systems. Computer Science at NITK Surathkal, currently at Umbra Privacy. Portfolio of shipped open-source projects, work history, and writing.",
   applicationName: "Adithya Anand Portfolio",
-  authors: [{ name: "Adithya Anand", url: "https://github.com/adithya-adee" }],
+  authors: [{ name: "Adithya Anand", url: "https://github.com/glitchymoon" }],
   creator: "Adithya Anand",
   publisher: "Adithya Anand",
   keywords: [

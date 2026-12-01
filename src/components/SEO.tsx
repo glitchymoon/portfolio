@@ -30,7 +30,7 @@ export default function StructuredData() {
 
     // Professional profiles
     sameAs: [
-      "https://github.com/adithya-adee",
+      "https://github.com/glitchymoon",
       "https://www.linkedin.com/in/adithya-a-8bb28128a",
       "https://x.com/glitchy_moon_",
       "https://peerlist.io/glitchy_moon",
@@ -215,7 +215,7 @@ export default function StructuredData() {
         "@type": "CreativeWork",
         position: 3,
         name: "ShadowLend",
-        url: "https://github.com/adithya-adee/ShadowLend",
+        url: "https://github.com/glitchymoon/ShadowLend",
         description:
           "Privacy-preserving lending protocol on Solana — protects user deposit and borrow balances using client-side encryption, Ed25519 signatures, and Arcium Trusted Execution Environments (TEEs). Risk computation (Health Factor, interest) runs inside Arcium MXEs.",
         author: { "@id": `${baseUrl}/#person` },
@@ -226,7 +226,7 @@ export default function StructuredData() {
         "@type": "CreativeWork",
         position: 4,
         name: "SolidKYC",
-        url: "https://github.com/adithya-adee/SolidKYC",
+        url: "https://github.com/glitchymoon/SolidKYC",
         description:
           "Privacy-preserving on-chain KYC verification system on Solana using zero-knowledge proofs (Circom / snarkjs). Users prove identity validity without revealing personal data; Anchor program verifies zk-SNARK proofs on-chain.",
         author: { "@id": `${baseUrl}/#person` },

@@ -17,7 +17,7 @@ const socialLinks = [
   {
     name: "GitHub",
     icon: <SiGithub aria-hidden="true" size={18} />,
-    url: "https://github.com/adithya-adee",
+    url: "https://github.com/glitchymoon",
   },
   {
     name: "X (Twitter)",
