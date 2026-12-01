@@ -217,7 +217,7 @@ export function CommandPalette({ initialOpen = false }: CommandPaletteProps = {}
         label: "GitHub",
         icon: <SiGithub aria-hidden="true" size={14} />,
         type: "external",
-        href: "https://github.com/adithya-adee",
+        href: "https://github.com/glitchymoon",
         keywords: "code repos open source",
       },
       {

@@ -10,7 +10,7 @@
       "Published and distributed via Crates.io with 926 active downloads."
     ],
     "live_url": "https://crates.io/crates/crab-clean",
-    "github_url": "https://github.com/adithya-adee/crab-clean",
+    "github_url": "https://github.com/glitchymoon/crab-clean",
     "video_url": "",
     "skills": ["Rust", "Rayon", "CLI Tools"],
     "case_study": {
@@ -48,7 +48,7 @@
       "Features a modular architecture with IDL-based type generation, providing a decoupled SDK for custom instruction decoding and type-safe event handling."
     ],
     "live_url": "https://crates.io/crates/solana-indexer-sdk",
-    "github_url": "https://github.com/adithya-adee/solana-indexer",
+    "github_url": "https://github.com/glitchymoon/solana-indexer",
     "video_url": "",
     "skills": ["Rust", "Solana RPC", "Open Telemetry", "Solana SDK", "Tokio", "WebSockets"],
     "case_study": {
@@ -86,7 +86,7 @@
       "Implemented risk calculation logic (Interest, Health Factor) directly inside Arcium MXEs (Trusted Execution Environments) to secure borrowing positions."
     ],
     "live_url": "",
-    "github_url": "https://github.com/adithya-adee/ShadowLend",
+    "github_url": "https://github.com/glitchymoon/ShadowLend",
     "video_url": "",
     "skills": ["Solana", "Anchor", "Arcium TEE", "Cryptography"],
     "case_study": {
@@ -164,7 +164,7 @@
       "Implemented Redux for consistent global state management"
     ],
     "live_url": "https://hackverse-sandy.vercel.app",
-    "github_url": "https://github.com/adithya-adee/hackverse",
+    "github_url": "https://github.com/glitchymoon/hackverse",
     "video_url": "",
     "skills": ["NestJS", "PostgreSQL", "Prisma ORM", "Next.js", "Redux"],
     "case_study": {
@@ -205,7 +205,7 @@
       "Ensured non-custodial identity ownership by allowing users to control credentials locally while only submitting proofs to the blockchain."
     ],
     "live_url": "https://solidkyc.vercel.app",
-    "github_url": "https://github.com/adithya-adee/SolidKYC",
+    "github_url": "https://github.com/glitchymoon/SolidKYC",
     "video_url": "",
     "skills": ["Solana", "Anchor", "zk-SNARKs", "Circom", "React"],
     "case_study": {
